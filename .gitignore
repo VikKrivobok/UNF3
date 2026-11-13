@@ -1,0 +1,20 @@
+# Временные и служебные файлы 1С
+*.log
+*.tmp
+*.bak
+*.cf
+*.cfe
+*.epf
+*.erf
+*.zip
+*.rar
+*.7z
+
+# ОС и IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Локальные настройки, если не хотите их коммитить
+# .cursor/mcp.json
